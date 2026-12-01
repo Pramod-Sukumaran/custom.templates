@@ -87,3 +87,26 @@ body.menu-open{overflow:hidden}
 @media(max-width:900px){.plan-track{grid-auto-columns:calc((100% - 22px)/2)}.footer-lower{grid-template-columns:1.5fr 1fr 1fr;gap:40px}.footer-newsletter{grid-row:span 2}.footer-column:last-child{grid-column:2/-1}}
 @media(max-width:680px){.transition-curtain{grid-template-columns:repeat(6,1fr)}.transition-curtain span:nth-child(n+7){display:none}.plan-track{grid-auto-columns:83%}.footer-invitation{min-height:365px;padding:54px 24px 65px}.footer-monogram{font-size:62px;margin-bottom:32px}.footer-invitation h2{font-size:36px;line-height:1.02;margin-bottom:34px}.desktop-break{display:none}.footer-lower{grid-template-columns:1fr 1fr;gap:45px 25px;padding-top:48px;padding-bottom:68px}.footer-newsletter{grid-column:1/-1;grid-row:auto}.footer-newsletter form{max-width:none}.footer-column:last-child{grid-column:auto}.footer-base{padding-bottom:30px;flex-direction:column;gap:8px}.footer-to-top{bottom:45px;right:20px;width:40px;height:40px;font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.transition-curtain{display:none!important}.hero-image,.hero-content{transition:none!important;transform:none!important;filter:none!important;opacity:1!important}}
+
+/* Blue Nile announcement */
+.brand-strip{background:#151c39;color:#fff;padding:0}
+.brand-strip .shell{display:grid;grid-template-columns:max-content minmax(0,1fr) 145px;align-items:center;gap:24px;max-width:1365px;min-height:196px;padding:38px 0}
+.brand-strip-title{margin:0;white-space:nowrap;font:400 clamp(27px,2vw,31px)/1.15 'Cormorant Garamond',serif;letter-spacing:-.035em}
+.brand-strip-copy{max-width:700px;margin:0;padding-left:25px;border-left:1px solid #ffffffa8;font:400 16px/1.5 'DM Sans',sans-serif;letter-spacing:0}
+.brand-strip-cta{min-height:50px;padding:12px 24px;border-radius:999px;background:#fff;color:#151c39;display:inline-flex;align-items:center;justify-content:center;font:700 12px/1 'DM Sans',sans-serif;letter-spacing:.03em;white-space:nowrap;transition:background .2s,transform .2s}
+.brand-strip-cta:hover{background:#e8eaf1;transform:translateY(-2px)}
+.brand-strip-cta:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:1050px){
+  .brand-strip .shell{grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;min-height:0;padding:38px 0}
+  .brand-strip-title{grid-column:1}
+  .brand-strip-copy{grid-column:1;grid-row:2;padding-left:0;border-left:0}
+  .brand-strip-cta{grid-column:2;grid-row:1/3}
+}
+@media(max-width:680px){
+  .brand-strip .shell{grid-template-columns:1fr;gap:16px;padding:36px 0}
+  .brand-strip-title,.brand-strip-copy,.brand-strip-cta{grid-column:1;grid-row:auto}
+  .brand-strip-title{white-space:normal;font-size:30px}
+  .brand-strip-copy{font-size:14px}
+  .brand-strip-cta{justify-self:start;min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){.brand-strip-cta{transition:none}}

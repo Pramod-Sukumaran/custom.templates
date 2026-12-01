@@ -1,0 +1,109 @@
+.hero-bottom {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+  gap: 30px;
+  min-width: 0;
+}
+
+.hero h1 {
+  max-width: 690px;
+  padding: 0 0 8px 10px;
+  font-size: clamp(3.2rem, 5.45vw, 5.4rem);
+  line-height: .95;
+}
+
+.hero-search {
+  width: min(100%, 440px);
+  min-width: 0;
+  max-width: 100%;
+  grid-column: 1 / -1;
+  justify-self: flex-start;
+  border-top: 1px solid #ffffff32;
+  padding: 18px 0 0;
+}
+
+.hero-bottom .hero-search > p:first-child {
+  max-width: 600px;
+  margin: 0 0 26px;
+  padding: 0;
+  border: 0;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-size: clamp(16px, calc(1vw + 8px), 20px);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -.02em;
+  line-height: 1.55;
+}
+
+#hero-search-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 142px;
+  gap: 8px;
+  min-width: 0;
+}
+
+.hero-field {
+  display: block;
+  min-width: 0;
+}
+
+.hero-field input {
+  width: 100%;
+  min-width: 0;
+  height: 58px;
+  padding: 0 15px;
+  border: 1px solid #fff;
+  border-radius: 0;
+  background: #fff;
+  color: #172939;
+  font: 500 15px 'DM Sans', sans-serif;
+  color-scheme: light;
+}
+
+#hero-search-form button {
+  height: 58px;
+  border: 1px solid #a38d7e;
+  border-radius: 0;
+  background: #a38d7e;
+  color: white;
+  font: 700 14px 'DM Sans', sans-serif;
+  letter-spacing: .05em;
+  transition: background .25s, border-color .25s;
+}
+
+#hero-search-form button:hover {
+  border-color: #887363;
+  background: #887363;
+}
+
+.hero-bottom .hero-search-status {
+  margin: 13px 0 0;
+  padding: 0;
+  border: 0;
+  color: white;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.plan-search-status {
+  margin: -35px 0 28px;
+  color: #43545d;
+  font-size: 15px;
+}
+
+.plan[hidden],
+.plan-search-status[hidden],
+.hero-search-status[hidden] {
+  display: none;
+}
+
+@media (max-width: 680px) {
+  .hero { min-height: 710px; }
+  .hero-content { padding-bottom: 28px; }
+  .hero-bottom { gap: 24px; }
+  .hero h1 { padding: 0 8px; }
+  .hero-bottom .hero-search > p:first-child { margin-bottom: 22px; }
+  .hero-field input, #hero-search-form button { height: 53px; font-size: 14px; }
+  .plan-search-status { margin-top: -16px; }
+}

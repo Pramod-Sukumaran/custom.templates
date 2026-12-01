@@ -1,0 +1,99 @@
+.brand-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  background: #10243a;
+  color: #f6f4f2;
+  clip-path: inset(0 0 0 0);
+}
+
+body.intro-active { overflow: hidden; }
+body.intro-active .brand-intro {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.brand-intro-panel {
+  position: relative;
+  width: min(380px, 76vw);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  opacity: .55;
+  transform: scale(.68);
+  transition: transform 1.25s cubic-bezier(.2,.8,.2,1), opacity 1.25s ease, filter .8s ease;
+}
+
+.intro-playing .brand-intro-panel { opacity: 1; transform: scale(1); }
+
+.brand-intro-monogram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  opacity: 0;
+  transform: scale(.72);
+  transition: transform 1.25s cubic-bezier(.2,.8,.2,1) .35s;
+}
+
+.brand-intro-monogram img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.brand-intro-monogram span {
+  font: 400 38px/1 'Bodoni Moda', serif;
+  letter-spacing: .05em;
+}
+
+.brand-intro-monogram small {
+  font: 500 8px/1 'Inter', sans-serif;
+  letter-spacing: .3em;
+}
+
+.intro-playing .brand-intro-monogram { opacity: 1; transform: scale(1); }
+
+.brand-intro-edge {
+  position: absolute;
+  font: 500 9px/1 'DM Sans', sans-serif;
+  letter-spacing: .3em;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.intro-playing .brand-intro-edge { opacity: .84; }
+.brand-intro-edge.top { top: 32px; left: 50%; transform: translateX(-50%); }
+.brand-intro-edge.bottom { bottom: 32px; left: 50%; transform: translateX(-50%); }
+.brand-intro-edge.left { left: 31px; top: 50%; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); }
+.brand-intro-edge.right { right: 31px; top: 50%; writing-mode: vertical-rl; transform: translateY(-50%); }
+
+.intro-exiting .brand-intro {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path .95s cubic-bezier(.76,0,.24,1);
+}
+.intro-exiting .brand-intro-panel { transform: scale(1.12); filter: blur(10px); }
+
+@media (max-width: 680px) {
+  .brand-intro-panel { width: min(310px, 78vw); }
+  .brand-intro-monogram img { width: 72px; height: 72px; }
+  .brand-intro-monogram span { font-size: 32px; }
+  .brand-intro-edge { font-size: 7px; letter-spacing: .22em; }
+  .brand-intro-edge.top { top: 24px; }
+  .brand-intro-edge.bottom { bottom: 24px; }
+  .brand-intro-edge.left { left: 23px; }
+  .brand-intro-edge.right { right: 23px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-intro { display: none !important; }
+  body.intro-active { overflow: auto; }
+}

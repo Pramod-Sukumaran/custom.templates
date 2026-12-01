@@ -1,0 +1,143 @@
+.site-menu {
+  background: #ececec;
+  color: #172939;
+  z-index: 1;
+}
+
+.site-menu .menu-inner {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  width: min(76%, 1460px);
+  padding-top: clamp(70px, 12vh, 115px);
+  padding-bottom: 65px;
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  border-left: 1px solid #b8c4c9;
+  padding: 28px 0 28px 28px;
+}
+
+.site-menu .menu-list a {
+  display: block;
+  border: 0;
+  color: #172939;
+  font: 400 clamp(36px, 3.1vw, 50px)/1.2 'Bodoni Moda', serif;
+  font-optical-sizing: auto;
+  letter-spacing: -.035em;
+  transition: color .25s ease, transform .25s ease;
+}
+
+.site-menu .menu-list a:hover,
+.site-menu .menu-list a:focus-visible {
+  color: #54728b;
+  transform: translateX(8px);
+  opacity: 1;
+}
+
+.site-menu .menu-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  width: min(76%, 1460px);
+  margin-top: auto;
+  border-color: #b8c4c9;
+  color: #172939;
+  padding: 25px 0 20px;
+  font-size: 12px;
+  letter-spacing: .18em;
+}
+
+.site-menu .menu-contact { display: flex; flex-wrap: wrap; gap: 12px 26px; }
+.site-menu .menu-contact a { display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font: 500 13px/1.5 'Inter', sans-serif; letter-spacing: normal; }
+.site-menu .menu-contact svg { width: 19px; height: 19px; flex: none; }
+
+.site-menu .menu-address {
+  color: var(--navy);
+  font: 500 13px/1.5 'Inter', sans-serif;
+  letter-spacing: normal;
+  text-align: right;
+}
+
+.menu-label {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 246px;
+  height: 90px;
+  border-left: 1px solid #cbd1d2;
+  color: #101b28;
+  font: 800 20px/1 'Inter', sans-serif;
+}
+
+.menu-button span {
+  position: absolute;
+  width: 34px;
+  height: 3px;
+  background: #101b28;
+  top: 38px;
+  left: 28px;
+}
+
+.menu-button span:last-child { top: 47px; }
+
+@media (max-width: 680px) {
+  .menu-label { display: none; }
+  .menu-button span { top: 28px; left: 15px; }
+  .menu-button span:last-child { top: 37px; }
+
+  .site-menu .menu-inner {
+    width: calc(100% - 40px);
+    padding-top: clamp(45px, 8vh, 80px);
+    padding-bottom: 42px;
+  }
+
+  .menu-list {
+    gap: clamp(10px, 2.2vh, 20px);
+    padding: 12px 0 12px 20px;
+  }
+
+  .site-menu .menu-list a {
+    font-size: clamp(32px, 8vw, 42px);
+  }
+
+  .site-menu .menu-footer {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 18px;
+    width: calc(100% - 40px);
+    padding: 20px 0 16px;
+    font-size: 10px;
+  }
+
+  .site-menu .menu-contact { flex-direction: column; gap: 10px; }
+  .site-menu .menu-address { align-self: flex-end; max-width: 100%; }
+}
+
+@media (max-width: 400px) {
+  .menu-button span { left: 9px; }
+}
+
+/* Keep the full light header visible as the page scrolls. */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  background: #f8f9f8;
+}
+
+body > main { padding-top: 90px; }
+html { scroll-padding-top: 90px; }
+
+@media (max-width: 680px) {
+  body > main { padding-top: 72px; }
+  html { scroll-padding-top: 72px; }
+}

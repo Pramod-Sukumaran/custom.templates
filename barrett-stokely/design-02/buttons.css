@@ -1,0 +1,80 @@
+/* Match the footer CTA while preserving the floor plan and menu controls. */
+#hero-search-form button,
+.line-link,
+.white-button,
+.dark-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  min-width: 154px;
+  height: 47px;
+  min-height: 47px;
+  padding: 10px 31px;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  font: 400 13px/1 'DM Sans', sans-serif;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  text-align: center;
+  white-space: nowrap;
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+
+.line-link,
+.dark-button {
+  color: #171d34;
+}
+
+.line-link span {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.line-link:hover,
+.dark-button:hover {
+  background: #171d34;
+  border-color: #171d34;
+  color: #eeeef0;
+  transform: none;
+  opacity: 1;
+}
+
+#hero-search-form {
+  grid-template-columns: minmax(0, 1fr) 154px;
+  align-items: center;
+}
+
+.hero-field input {
+  height: 47px;
+}
+
+#hero-search-form button,
+.white-button {
+  color: #eeeef0;
+}
+
+#hero-search-form button {
+  width: 154px;
+  border-color: #e3e5e7;
+}
+
+#hero-search-form button:hover,
+.white-button:hover {
+  background: #eeeef0;
+  border-color: #eeeef0;
+  color: #171d34;
+  transform: none;
+  opacity: 1;
+}
+
+@media (max-width: 680px) {
+  .hero-field input,
+  #hero-search-form button {
+    height: 47px;
+    font-size: 13px;
+  }
+}

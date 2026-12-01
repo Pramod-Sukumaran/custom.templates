@@ -1,0 +1,125 @@
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #173654;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: block;
+  flex: none;
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  filter: brightness(0) saturate(100%) invert(19%) sepia(23%) saturate(1753%) hue-rotate(171deg) brightness(93%) contrast(94%);
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.brand-name {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 50px;
+  font-weight: 400;
+  letter-spacing: .05em;
+  white-space: nowrap;
+}
+
+.brand-subtitle {
+  margin-top: 3px;
+  font: 500 9px/1 'Inter', sans-serif;
+  letter-spacing: .34em;
+}
+
+.footer-logo.brand-lockup {
+  flex-direction: column;
+  gap: 4px;
+  color: #f7f5ed;
+  margin-bottom: 38px;
+}
+
+.footer-logo .brand-mark {
+  width: 78px;
+  height: 78px;
+  filter: brightness(0) invert(1);
+}
+
+.hero-date-field { position: relative; }
+.hero-date-field input { padding-right: 48px; cursor: pointer; }
+.hero-calendar-icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+  color: #173654;
+  pointer-events: none;
+}
+
+.hero-calendar {
+  position: absolute;
+  z-index: 10;
+  bottom: calc(100% + 7px);
+  left: 0;
+  width: 280px;
+  max-width: calc(100vw - 40px);
+  padding: 8px;
+  border: 1px solid #c7c7c7;
+  background: #fff;
+  box-shadow: 0 8px 18px #0003;
+  color: #242424;
+  font: 400 14px/1.3 'Inter', sans-serif;
+}
+
+.hero-calendar[hidden] { display: none; }
+.hero-calendar-header { display: grid; grid-template-columns: 28px 1fr 28px; align-items: center; gap: 6px; padding: 4px 4px 7px; }
+.hero-calendar-header span { text-align: center; }
+.hero-calendar-weekdays, .hero-calendar-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; }
+.hero-calendar-weekdays { border-top: 1px solid #d8d8d8; border-bottom: 1px solid #d8d8d8; padding: 6px 0; }
+.hero-calendar-days { padding: 3px 0 7px; }
+.hero-calendar-days > span { min-height: 32px; }
+
+#hero-search-form .hero-calendar button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  min-width: 0;
+  height: 32px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #242424;
+  font: 400 14px/1 'Inter', sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  transition: background .15s ease;
+}
+
+.hero-calendar-days button { justify-self: center; }
+#hero-search-form .hero-calendar button:hover:not(:disabled) { background: #e6e6e6; color: #242424; }
+#hero-search-form .hero-calendar button:disabled { color: #d4d4d4; cursor: default; }
+#hero-search-form .hero-calendar .is-selected { background: #ececec; }
+#hero-search-form .hero-calendar .hero-calendar-prev { width: 27px; height: 27px; background: #6289b3; color: #fff; font-size: 22px; }
+#hero-search-form .hero-calendar .hero-calendar-prev:hover:not(:disabled) { background: #4c739e; color: #fff; }
+#hero-search-form .hero-calendar .hero-calendar-next { font-size: 22px; }
+.hero-calendar-footer { display: flex; justify-content: flex-end; border-top: 1px solid #d8d8d8; padding: 8px 0 0; }
+#hero-search-form .hero-calendar .hero-calendar-done { width: auto; height: 37px; padding: 0 12px; background: #6289b3; color: #fff; }
+#hero-search-form .hero-calendar .hero-calendar-done:hover { background: #4c739e; color: #fff; }
+
+@media (max-width: 680px) {
+  .brand-lockup { gap: 6px; }
+  .brand-mark { width: 40px; height: 40px; }
+  .brand-name { font-size: clamp(30px, 8vw, 40px); }
+  .brand-subtitle { font-size: 7px; }
+  .footer-logo .brand-mark { width: 64px; height: 64px; }
+  .footer-logo .brand-name { font-size: 42px; }
+}

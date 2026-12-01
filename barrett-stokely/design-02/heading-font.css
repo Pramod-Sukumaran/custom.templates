@@ -1,0 +1,50 @@
+h1,
+h2,
+h3,
+.site-menu .menu-heading,
+.footer-invitation h2 {
+  font-family: 'Bodoni Moda', serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -.035em;
+}
+
+.hero h1 {
+  font-weight: 400;
+}
+
+h2,
+.section-heading h2,
+.statement h2,
+.footer-invitation h2 {
+  font-size: clamp(2.8rem, 3.7vw, 4.2rem);
+}
+
+.wordmark-new {
+  display: inline-block;
+  color: #173654;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 50px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.footer-logo {
+  color: #f7f5ed;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: .05em;
+  line-height: 1;
+  margin: 0 0 38px;
+}
+
+@media (max-width: 400px) {
+  .site-header { padding-inline: 12px; }
+  .menu-button { width: 52px; }
+  .menu-button span { left: 14px; }
+}

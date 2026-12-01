@@ -1,0 +1,117 @@
+.hero-media {
+  background: none;
+  overflow: hidden;
+}
+
+.hero-content { justify-content: center; }
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0;
+  clip-path: inset(0 0 0 100%);
+  transform: scale(1.04);
+  transition: clip-path 1.1s cubic-bezier(.76, 0, .24, 1), opacity .7s ease, transform 1.5s ease;
+}
+
+.hero-slide.is-leaving {
+  z-index: 1;
+  opacity: 1;
+  clip-path: inset(0);
+  transform: scale(1);
+}
+
+.hero-slide.is-active {
+  z-index: 2;
+  opacity: 1;
+  clip-path: inset(0);
+  transform: scale(1);
+}
+
+.hero-slide img,
+.hero-slide video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero[data-hero-mode="image"] .hero-slide video,
+.hero[data-hero-mode="video"] .hero-slide img {
+  display: none;
+}
+
+.hero-slider-controls {
+  position: absolute;
+  z-index: 7;
+  right: 3.5vw;
+  bottom: 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.hero-media-switch,
+.hero-counters {
+  display: flex;
+  gap: 6px;
+}
+
+.hero-media-switch button {
+  border: 1px solid #ffffffa8;
+  background: #10243a66;
+  color: #fff;
+  min-height: 31px;
+  padding: 5px 11px;
+  font: 600 10px/1 'DM Sans', sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  transition: background .25s ease, color .25s ease;
+}
+
+.hero-media-switch button[aria-pressed="true"],
+.hero-media-switch button:hover {
+  background: #fff;
+  color: #172939;
+}
+
+.hero-counters button {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #ffffffb8;
+  border-radius: 0;
+  background: #10243a66;
+  color: #fff;
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+
+.hero-counters button.is-active,
+.hero-counters button:hover {
+  border-color: #fff;
+  background: #fff;
+  color: #172939;
+}
+
+@media (max-width: 680px) {
+  .hero-slider-controls {
+    top: 18px;
+    right: 20px;
+    bottom: auto;
+  }
+
+  .hero-counters button {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero-media-switch button {
+    min-height: 28px;
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide { transition: none; }
+}

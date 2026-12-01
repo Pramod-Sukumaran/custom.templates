@@ -6,8 +6,8 @@ Static website design previews for the custom templates team. Designs are groupe
 
 | Design | Concept | Live preview |
 | --- | --- | --- |
-| [design-01](Sites/barrett-stokely/design-01/) | CAIRO apartment living | [View site](https://pramod-sukumaran.github.io/custom.templates/Sites/barrett-stokely/design-01/) |
-| [design-02](Sites/barrett-stokely/design-02/) | Blue Nile apartment living | [View site](https://pramod-sukumaran.github.io/custom.templates/Sites/barrett-stokely/design-02/) |
+| [design-01](barrett-stokely/design-01/) | CAIRO apartment living | [View site](https://pramod-sukumaran.github.io/custom.templates/Sites/barrett-stokely/design-01/) |
+| [design-02](barrett-stokely/design-02/) | Blue Nile apartment living | [View site](https://pramod-sukumaran.github.io/custom.templates/Sites/barrett-stokely/design-02/) |
 
 These are design previews. Property details, availability, and contact features shown in a concept may be illustrative or incomplete.
 

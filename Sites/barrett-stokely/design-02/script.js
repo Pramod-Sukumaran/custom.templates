@@ -312,6 +312,11 @@ document.querySelector('#hero-search-form').addEventListener('submit', event => 
   document.querySelector('#floorplans').scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth' });
 });
 
+document.querySelector('.footer-to-top').addEventListener('click', event => {
+  event.preventDefault();
+  window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+});
+
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
